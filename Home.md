@@ -1,0 +1,3 @@
+- [ ] Define the project
+- [ ] Create a work breakdown structure.
+- [ ] Select a communications platform.
