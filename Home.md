@@ -1,3 +1,3 @@
 - [ ] Define the project
-- [ ] Create a work breakdown structure.
+- [ ] Create a work breakdown structure workflow.
 - [ ] Select a communications platform.
